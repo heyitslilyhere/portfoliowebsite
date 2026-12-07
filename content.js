@@ -106,7 +106,7 @@ window.SITE = {
       textRotate: "-1deg",   // tilt of the typed text (negative = up to the right). The paper itself is ~0.3°; 1° makes the slope visible
     },
     paragraphs: [
-      "Hi, I'm Lily. I turn ideas into finished work.",
+      "I turn ideas into finished work.",
       "I'm a Creative Producer with both in-house and agency experience. I love getting into the weeds to work out the best way to bring a brief to life, and turning one-off creative into something repeatable and scalable.",
       "Most recently I spent five years at Canva producing growth marketing ads, UGC creator programs, global campaigns and organic social. Before that I was agency-side producing video and digital work for clients such as Google, LinkedIn and VMware.",
       "I'm calm, organised and good at bringing clarity to complex projects.",
