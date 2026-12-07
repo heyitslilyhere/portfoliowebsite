@@ -47,6 +47,16 @@
     var img = card.querySelector(".paper__img");
     img.src = note.image;
     card.style.setProperty("--top", note.textTop || "35%");
+    // The paper is drawn with border-image: the top (holes + handwritten heading, down to where the
+    // typed text starts), the side edges and the bottom edge keep their shape, and only the plain
+    // paper in the middle stretches. So long copy makes the card taller without squashing the heading.
+    var t = parseFloat(note.textTop || "35");
+    var bg = el("div", { class: "paper__bg", "aria-hidden": "true" });
+    bg.style.borderImageSource = 'url("' + note.image + '")';
+    bg.style.borderImageSlice = t + "% 6% 8% 6% fill";
+    card.style.setProperty("--t", t);
+    card.insertBefore(bg, card.firstChild);
+    card.classList.add("has-bg");
     if (note.textRotate) card.style.setProperty("--rot", note.textRotate);
     if (note.textSize) card.style.setProperty("--fs", note.textSize);
     function fit() { if (img.naturalWidth) card.style.setProperty("--ar", img.naturalWidth / img.naturalHeight); }
